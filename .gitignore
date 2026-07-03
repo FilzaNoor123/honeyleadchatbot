@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+memory.db
+memory.db-shm
+memory.db-wal

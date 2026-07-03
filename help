@@ -1,0 +1,12 @@
+🛑 Step 1 — Purana server band karo
+
+Get-CimInstance Win32_Process -Filter "Name = 'python.exe'" | Where-Object { $_.CommandLine -like '*streamlit*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }
+📂 Step 2 — Folder mein jao + venv activate karo
+
+cd d:\chatbot
+.\.venv\Scripts\Activate.ps1
+Activate hone ke baad prompt ke aage (.venv) dikhega — iska matlab env on hai. ✅
+
+▶️ Step 3 — Streamlit run karo
+
+streamlit run streamlit_app.py
